@@ -1,0 +1,18 @@
+{
+  "university_name": "جامعة اليرموك",
+  "website": "https://www.yu.edu.jo",
+  "news_url": "https://www.yu.edu.jo/index.php/yu-news",
+  "data_file": "yarmouk_data_pro.txt",
+  "language_default": "العربية",
+  "faculties": [
+    "عام",
+    "القبول والتسجيل",
+    "كلية الحجاوي للهندسة التكنولوجية",
+    "كلية الطب",
+    "كلية الصيدلة",
+    "كلية العلوم",
+    "كلية الآداب",
+    "كلية الشريعة",
+    "الدراسات العليا"
+  ]
+}

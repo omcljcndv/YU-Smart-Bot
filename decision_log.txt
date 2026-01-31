@@ -1,0 +1,3 @@
+{"query": "مرحبا", "source": "csv", "url": "https://www.yu.edu.jo/"}
+{"query": "من هو رئيس الجامعة", "source": "csv", "url": "https://www.yu.edu.jo/"}
+{"query": "كم  عدد كليات الجامعة", "source": "csv", "url": "https://www.yu.edu.jo/"}
